@@ -30,11 +30,23 @@ if (comprobarPrecio(preciool)) { // Si se cumple la función de comprobar precio
 }
 
 
-
-
 // comprobarPrecio("")
 // comprobarPrecio(0)
 // comprobarPrecio(-50000)
 // comprobarPrecio("aaaaa")
 // comprobarPrecio("50000aaaaa")
-// comprobarPrecio(50000)
+/
+
+function filtrarPrecios(precioMinimo, precioMaximo){ // Se  crea la función filtrarPrecios (pasando parámetros precioMinimo y precioMaximo)
+let preciosPisos = [400, 650, 900, 1200]; // Let precioPisos guarda los precios de los pisos en un array 
+let pisosFiltrados = []; //  Se crea un array vacío para guardar los precios filtrados
+
+
+preciosPisos.forEach(precioPiso => { // Recorre el array preciosPisos y en cada iteración pasa el valor a precioPiso
+
+    if ((precioPiso >= precioMinimo) && (precioPiso <= precioMaximo)) { // Se establece condición:  Si el precioPiso está entre PrecioMinimo y precioMaximo
+        pisosFiltrados.push(precioPiso); // Si se cumple la condición anterior, añade precioPiso al array pisosFiltrados mediante push()
+}); // Aquí acaba el forEach
+
+return pisosFiltrados; // Devuelve los precios de los pisosFiltrados.
+}
