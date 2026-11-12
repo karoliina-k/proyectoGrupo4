@@ -8,6 +8,8 @@
     
     <link rel="stylesheet" href="style.css">
 
+    <script src="test-fotografias.js"></script>
+
 </head>
 
 <body>
@@ -271,8 +273,10 @@ Inicio >Publicar Alojamiento<br>
     </div>
 
     <div>
-       <label for="name">Publicar fotografías *</label> 
-       <input type="text" id="foto" name="foto" placeholder="+ Añadir fotografías"></input>
+       <label for="fotografia">Publicar fotografías *</label> 
+       <input type="file" id="fotografia" name="fotografia" placeholder="+ Añadir fotografías" accept="image/*" required></input>
+        <img id="vista-previa" alt="Vista previa de la fotografía del alojamiento" width="250" style="display: none;">
+        <p id="resultado-foto"></p> 
     </div>
    
     <div>
@@ -282,7 +286,7 @@ Inicio >Publicar Alojamiento<br>
     </div> 
    
 
-    <button type="submit">Publicar Alojamiento</button>
+    <button type="button" onclick="publicarAlojamiento()">Publicar Alojamiento</button>
     <a href=index.html class="boton-inicio">Volver al Inicio</a>
 </form>
 </div>
