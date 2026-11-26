@@ -1,0 +1,7 @@
+//  Configuración de ejemplo para XAMPP
+//  Copiar este archivo como config.ini y adaptar los valores al entorno local.
+
+server = "localhost"
+user = "root"
+password = ""
+bd = "inmobiliaria"

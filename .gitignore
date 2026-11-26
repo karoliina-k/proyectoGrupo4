@@ -1,0 +1,12 @@
+# Configuración privada
+/config.ini
+**/config.ini
+
+# Dependencias instaladas con Composer
+/vendor/
+
+# Pruebas locales
+/pruebas_locales/
+
+# Archivos temporales
+*.log

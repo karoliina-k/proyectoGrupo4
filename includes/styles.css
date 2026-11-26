@@ -1,0 +1,397 @@
+/* 1. ESTILOS GENERALES --------------------------------------- */
+
+/* Elimina las separaciones predeterminadas del navegador. */
+* {
+    margin: 0;                  /* Elimina el margen exterior predeterminado */
+    padding: 0;                 /* Elimina el espacio interior predeterminado */
+    box-sizing: border-box;     /* Incluye bordes y padding dentro de width y height */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Utiliza Arial como letra principal */
+    background-color: #f5f5f5;     /* Aplica un fondo gris claro a la página */
+}
+
+/* 2. CABECERA Y NAVEGACIÓN ----------------------------------- */
+
+#capçalera {
+    width: 100%;                         /* Ocupa toda la anchura disponible */
+    background-color: white;           /* Fondo blanco de la inmobiliaria */
+    display: flex;                       /* Organiza sus elementos mediante Flexbox */
+    justify-content: center;             /* Centra los elementos horizontalmente */
+    align-items: center;                 /* Centra los elementos verticalmente */
+    padding: 20px;                       /* Deja 20 píxeles de espacio interior */
+}
+
+#titolPrincipal {
+    color: #005c3b; /* Verde provisional, pendiente de confirmar con el prototipo */
+}
+
+#capçalera img {
+    width: 90px;                /* Limita la anchura de la imagen a 90 píxeles */
+    height: auto;               /* Conserva la proporción original de la imagen */
+}
+
+#navbar {
+    width: 100%;               /* Ocupa toda la anchura disponible */
+    min-height: 75px;          /* Establece una altura mínima de 75 píxeles */
+    background-color: white; /* Fondo blanco de la barra de navegación */
+    display: flex;             /* Distribuye los elementos con Flexbox */
+    justify-content: space-between; /* Separa los elementos horizontalmente */
+    align-items: center;       /* Centra los elementos verticalmente */
+    padding: 10px 100px;       /* Espacio vertical 10px y horizontal 100px */
+}
+
+/* 3. TÍTULOS Y DATOS DE LA SESIÓN ----------------------------- */
+
+h1 {
+    color: #174A50;           /* Muestra los títulos h1 en verde petróleo */
+}
+
+h2 {
+    color: #202020;           /* Muestra los títulos h2 en color casi negro */
+    text-align: center;       /* Centra el texto del título */
+    margin-bottom: 20px;      /* Deja 20 píxeles por debajo del título */
+    font-size: 32px;          /* Establece una letra de 32 píxeles según Figma */
+}
+
+h3 {
+    color: rgb(243, 156, 16); /* Conserva el color naranja original */
+}
+
+h4 {
+    color: rgb(8, 20, 155); /* Conserva el color azul original */
+    text-align: center;      /* Centra el texto */
+}
+
+#infoSesion {
+    background-color: white; /* Muestra la información sobre fondo blanco */
+    padding: 15px 20px;      /* Espacio interior: 15px vertical y 20px horizontal */
+    margin: 20px;            /* Separa el bloque 20px de los demás elementos */
+}
+
+#infoSesion p {
+    margin-bottom: 10px;     /* Separa los párrafos de la sesión */
+}
+
+/* 4. CONTENEDORES DEL FORMULARIO ----------------------------- */
+
+.Completo {
+    width: 100%;             /* Ocupa toda la anchura disponible */
+    min-height: 70vh;        /* Ocupa como mínimo el 70% de la altura visible */
+    display: flex;           /* Activa Flexbox para centrar el recuadro */
+    justify-content: center; /* Centra el recuadro horizontalmente */
+    align-items: center;     /* Centra el recuadro verticalmente */
+    padding: 30px 20px;     /* Evita que el contenido toque los bordes */
+}
+
+.centrado {
+    width: 100%;            /* Permite utilizar la anchura disponible */
+    max-width: 600px;       /* Impide superar los 600 píxeles de anchura */
+    background-color: white; /* Establece el fondo blanco del recuadro */
+    padding: 25px;         /* Deja 25 píxeles alrededor del contenido */
+    border-radius: 8px;    /* Redondea ligeramente las esquinas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Añade una sombra suave */
+}
+
+/* 5. CAMPOS Y ETIQUETAS -------------------------------------- */
+
+.formulario-conjunto {
+    display: flex;         /* Coloca la etiqueta y el campo en la misma fila */
+    align-items: center;   /* Centra verticalmente etiqueta y campo */
+    gap: 10px;             /* Separa 10 píxeles la etiqueta del campo */
+    margin-bottom: 15px;  /* Separa cada fila de la siguiente */
+}
+
+label {
+    display: block;        /* Hace que la etiqueta ocupe su propio bloque */
+    margin-bottom: 5px;    /* Deja separación debajo de las etiquetas generales */
+    font-weight: bold;     /* Muestra las etiquetas en negrita */
+}
+
+.formulario-conjunto label {
+    width: 160px;          /* Reserva 160 píxeles para el texto de la etiqueta */
+    flex-shrink: 0;        /* Impide que Flexbox reduzca ese ancho */
+    margin-bottom: 0;     /* Elimina el margen inferior dentro de las filas */
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;                 /* Hace que el campo ocupe el espacio disponible */
+    padding: 10px;               /* Deja espacio entre texto y bordes */
+    border: 1px solid #ccc;      /* Dibuja un borde gris claro */
+    border-radius: 4px;          /* Redondea ligeramente el campo */
+    background-color: #E3E3E3;   /* Aplica el fondo gris del prototipo */
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+input[type="password"]::placeholder {
+    color: #B89529;              /* Muestra los ejemplos en tono oliva de Figma */
+    opacity: 1;                  /* Evita que el navegador aclare ese color */
+}
+
+.asterisco-obligatorio {
+    color: #005331;              /* Colorea de verde los asteriscos obligatorios */
+}
+
+/* 6. TEXTO EXPLICATIVO Y ALINEACIÓN -------------------------- */
+
+.texto-secundario {
+    font-size: 13px;             /* Reduce el tamaño del texto informativo */
+    color: #202020;              /* Establece el color negro de la guía */
+    margin-top: 5px;            /* Separa el texto ligeramente del campo anterior */
+}
+
+/* Los párrafos informativos están en un div independiente.
+   Se alinean bajo el inicio de los campos: 160px + 10px. */
+.formulario-conjunto:has(> p.texto-secundario) {
+    display: block;              /* Evita aplicar columnas a los párrafos aislados */
+    padding-left: 170px;         /* Los desplaza hasta la posición de los inputs */
+}
+
+/* Clases reutilizables para alinear el TEXTO dentro de su contenedor. */
+.texto-izquierda {
+    text-align: left;            /* Alinea el texto al borde izquierdo del bloque */
+}
+
+.texto-centrado {
+    text-align: center;          /* Centra el texto dentro del bloque */
+}
+
+.texto-derecha {
+    text-align: right;           /* Alinea el texto al borde derecho del bloque */
+}
+
+/* 7. TIPO DE USUARIO ----------------------------------------- */
+
+.titulo-tipo-usuario {
+    justify-content: center;     /* Centra horizontalmente el título del rol */
+}
+
+.titulo-tipo-usuario label {
+    width: auto;                 /* Evita reservar 160px para este título */
+    text-align: center;          /* Centra las palabras del título */
+}
+
+.opciones-usuario {
+    display: flex;               /* Coloca los botones radio en la misma fila */
+    justify-content: center;     /* Centra las opciones horizontalmente */
+    align-items: center;         /* Alinea verticalmente las dos opciones */
+    gap: 20px;                   /* Separa Propietario e Inquilino */
+    margin-bottom: 15px;        /* Separa las opciones del botón de registro */
+}
+
+.opciones-usuario input[type="radio"] {
+    accent-color: #B89529;      /* Pinta en oliva la opción seleccionada */
+}
+
+/* 8. BOTONES Y ENLACES --------------------------------------- */
+
+button,
+input[type="submit"] {
+    padding: 10px 18px;         /* Espacio interior vertical y horizontal */
+    margin-top: 10px;          /* Separa el botón del elemento anterior */
+    background-color: #005331; /* Color verde principal de Figma */
+    color: white;              /* Muestra el texto del botón en blanco */
+    border: none;              /* Elimina el borde predeterminado */
+    border-radius: 4px;        /* Redondea las esquinas de los botones generales */
+    cursor: pointer;           /* Cambia el cursor a una mano al pasar por encima */
+}
+
+.formulario_acceso input[type="submit"],
+.formulario-conjunto button {
+    width: 220px;              /* Anchura de los botones de acceso y registro */
+    height: 38px;              /* Altura de los botones según el prototipo */
+    border-radius: 999px;      /* Redondea por completo los extremos */
+}
+
+/* Centra horizontalmente el botón de inicio de sesión */
+.formulario_acceso input[type="submit"] {
+    display: block;       /* Hace que el botón se comporte como un elemento de bloque */
+    margin: 10px auto 0;  /* 10px arriba, espacio automático a izquierda y derecha, 0 abajo */
+}
+
+.formulario-conjunto:has(button[type="submit"]) {
+    justify-content: center;  /* Centra el botón dentro de su fila Flexbox */
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #B89529; /* Cambia a oliva al pasar el ratón */
+}
+
+.centrado form > div {
+    margin-bottom: 15px;       /* Separa los bloques hijos del formulario */
+}
+
+.enlace-acceso {
+    display: block;            /* Sitúa el enlace en una línea propia */
+    width: 100%;               /* Permite centrarlo respecto al formulario */
+    text-align: center;        /* Centra el texto y el enlace de inicio de sesión */
+    margin-top: 15px;          /* Separa el enlace del botón anterior */
+    font-size: 13px;           /* Utiliza letra pequeña como en Figma */
+}
+
+/* 9. ESTILOS HEREDADOS DEL ERP BIBLIOTECA --------------------
+   Se conservan para no alterar otras páginas que aún los usan.
+   Más adelante se podrán adaptar a la aplicación inmobiliaria. */
+
+/* Vista ERP  */
+/*Títols tant sols gestió ERP*/
+#gestioBiblioteca h1 {
+    text-align: center; /* Alinea el texto horizontalmente */
+    margin-bottom: 20px; /* Deja espacio debajo del elemento */
+}
+
+/* Títol secció turquesa */
+#gestioBiblioteca h2 {
+    text-align: center; /* Alinea el texto horizontalmente */
+    color: rgb(200, 126, 15); /* Define el color del texto */
+    margin-bottom: 20px; /* Deja espacio debajo del elemento */
+}
+
+/* Títols de les 3 opcions de gestió */
+#gestioBiblioteca h3 {
+    text-align: center; /* Alinea el texto horizontalmente */
+    color: rgb(253, 252, 251); /* Define el color del texto */
+    margin-bottom: 15px; /* Deja espacio debajo del elemento */
+}
+
+/* CONTENIDOR GENERAL */
+#gestioBiblioteca {
+    padding: 20px; /* Deja espacio interior */
+}
+
+/* SECCIÓ TURQUESA
+   Conté el títol dels fills i el contenidor Flexbox */
+#contGestioBiblioteca {
+    width: 100%; /* Define la anchura del elemento */
+    margin: auto; /* Define los márgenes exteriores */
+    /* Centrem la secció */
+    padding: 20px; /* Deja espacio interior */
+    /* Espai interior */
+    background-color: aqua; /* Define el color de fondo */
+}
+
+/* CONTENIDOR FLEX
+   Els seus fills directes són contGestioBiblioteca, contGestioClients, contGestioComandes */
+.contGestioBiblioteca {
+    width: 100%; /* Define la anchura del elemento */
+    display: flex; /* Determina cómo se distribuye el elemento */
+    /* Distribuïm els tres fills horitzontalment */
+    flex-wrap: wrap; /* Permite distribuir elementos en varias filas */
+    /* Si no caben, poden passar a una altra fila */
+    gap: 40px; /* Separa los elementos entre sí */
+    /* sepació entre caixes de moment */
+}
+
+/* Primera opció de gestió: Clients -> 1er FILL */
+.contGestioClients {
+    width: calc((100% - 80px) / 3); /* Define la anchura del elemento */
+    /* El 100% de l'amplada menys els dos espais de 40px (gap), dividit entre 3 columnes */
+    background-color: rgb(83, 27, 71); /* Define el color de fondo */
+    padding: 20px; /* Deja espacio interior */
+    text-align: center; /* Alinea el texto horizontalmente */
+    align-content: center; /* Alinea el contenido dentro del contenedor */
+}
+
+/* Segonsa opció de gestió: Llibres -> 2n FILL */
+.contGestioLlibres {
+    width: calc((100% - 80px) / 3); /* Define la anchura del elemento */
+    /* El 100% de l'amplada menys els dos espais de 40px (gap), dividit entre 3 columnes */
+    background-color: rgb(113, 2, 83); /* Define el color de fondo */
+    padding: 20px; /* Deja espacio interior */
+    text-align: center; /* Alinea el texto horizontalmente */
+    align-content: center; /* Alinea el contenido dentro del contenedor */
+}
+
+/* Tercera opció de gestió: Comandes -> 3r FILL */
+.contGestioComandes {
+    width: calc((100% - 80px) / 3); /* Define la anchura del elemento */
+    /* El 100% de l'amplada menys els dos espais de 40px (gap), dividit entre 3 columnes */
+    /* Es reparteix proporc  1/3 columna, suma interespais i marges*/
+    background-color: rgb(227, 9, 125); /* Define el color de fondo */
+    padding: 20px; /* Deja espacio interior */
+    text-align: center; /* Alinea el texto horizontalmente */
+    align-content: center; /* Alinea el contenido dentro del contenedor */
+}
+
+/* Enllaços de les targetes ERP: més llegibles sobre fons foscos */
+.contGestioClients a,
+.contGestioLlibres a,
+.contGestioComandes a {
+    color: white; /* Define el color del texto */
+    font-weight: bold; /* Establece el grosor de la letra */
+}
+
+/* Icones vectorials de L'ERP */
+.iconaErp {
+    display: block; /* Determina cómo se distribuye el elemento */
+    width: 100px; /* Define la anchura del elemento */
+    /* Amplada de la icona */
+    height: 100px; /* Define la altura del elemento */
+    /* Alçada de la icona */
+    margin: 0 auto; /* Define los márgenes exteriores */
+    /* La centra horitzontalment */
+}
+
+/* CONTENIDOR CATALEG LLIBRE */
+
+/* Títols del cataleg */
+#catalegLlibres h3 {
+    text-align: center; /* Alinea el texto horizontalmente */
+    color: rgb(253, 252, 251); /* Define el color del texto */
+    margin-bottom: 15px; /* Deja espacio debajo del elemento */
+}
+
+#catalegLlibres {
+    padding: 20px; /* Deja espacio interior */
+}
+
+/* SECCIÓ TURQUESA
+   Conté el títol catàleg de llibres fora del contenidor flexbox */
+#contCatalegLlibres {
+    width: 100%; /* Define la anchura del elemento */
+    margin: auto; /* Define los márgenes exteriores */
+    /* Centrem la secció */
+    padding: 20px; /* Deja espacio interior */
+    /* Espai interior */
+    background-color: aqua; /* Define el color de fondo */
+}
+
+/* CONTENIDOR FLEX: organitza les fitxes dels llibres */
+.contLlibres {
+    width: 100%; /* Define la anchura del elemento */
+    display: flex; /* Determina cómo se distribuye el elemento */
+    flex-wrap: wrap; /* Permite distribuir elementos en varias filas */
+    gap: 40px; /* Separa los elementos entre sí */
+}
+
+/*Cada un dels llibres*/
+.contFitxaLlibre {
+    width: calc((100% - 80px) / 3); /* Define la anchura del elemento */
+    /* El 100% de l'amplada menys els dos espais de 40px (gap), dividit entre 3 columnes */
+    background-color: white; /* Gris molt clar */
+    padding: 20px; /* Deja espacio interior */
+    text-align: center; /* Alinea el texto horizontalmente */
+    align-content: center; /* Alinea el contenido dentro del contenedor */
+}
+
+/* Imatges de les portades proporció 2:3*/
+.portada {
+    display: block; /* Determina cómo se distribuye el elemento */
+    width: 130px; /* Amplada portada */
+    height: 195px; /* Alçada proporcional*/
+    margin: 0 auto; /* Es centra horitzontalment */
+}
+
+table {
+    border-collapse: collapse; /* Une los bordes de las celdas de la tabla */
+}
+
+td {
+    padding: 6px 10px; /* Deja espacio interior */
+    border: 1px solid #ccc; /* Define el borde del elemento */
+}
