@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Aplicación web para el alquiler de pisos y habitaciones por zonas" company="" webLink="http://" view-date="2026-05-04" view-index="0" gantt-divider-location="627" resource-divider-location="300" version="3.3.3322" locale="ca_ES">
+    <description><![CDATA[Diagrama de Gantt – Grupo 4 (2026).]]></description>
+    <view zooming-state="default:6" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="466" order="0"/>
+        <field id="tpd4" name="Inici" width="91" order="1"/>
+        <field id="tpd5" name="Finalització" width="69" order="2"/>
+        <field id="tpd15" name="Notes" width="20" order="3"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="210" order="0"/>
+        <field id="1" name="Funció" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="0" mon="0" tue="0" wed="0" thu="0" fri="0" sat="0"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="e6538626b01c4c85aed4489b4f9c1013" name="Revisión individual del material didáctico" meeting="false" start="2026-02-16" duration="1" complete="0" expand="true"/>
+        <task id="2" uid="04ffbb84897342ebb90ce10d7de10ab7" name="Análisis de necesidades y definición de la idea" meeting="false" start="2026-03-06" duration="3" complete="100" expand="true"/>
+        <task id="3" uid="50b3106e8ade4e9cbfff0aacd4991b13" name="Análisis mediante la técnica ¿Qué, Cómo, Por qué?" meeting="false" start="2026-03-06" duration="3" complete="100" expand="true"/>
+        <task id="4" uid="29e045d0d23f42099060e9859510c38d" name="Elaboración del diagrama de Ishikawa" meeting="false" start="2026-03-08" duration="1" complete="100" expand="true"/>
+        <task id="5" uid="53babc85f5a2432490a543eb0a6c2b34" name="Elaboración del diagrama de Gantt inicial" meeting="false" start="2026-03-23" duration="1" complete="100" expand="true"/>
+        <task id="1" uid="d243b0fd95db49ad8bdbd7c624145e82" name="Constitución del grupo" meeting="false" start="2026-03-06" duration="1" complete="100" expand="true"/>
+        <task id="6" uid="21e261f7f5024e86a955df3d96aa7ce1" name="Elaboración del diagrama de resolución de conflictos" meeting="false" start="2026-04-08" duration="1" complete="100" expand="true"/>
+        <task id="7" uid="707b503bf37f4d1da6e8cd5ef3e6c907" name="Elaboración del diagrama de actividad de la aplicación" meeting="false" start="2026-05-08" duration="1" complete="100" expand="true"/>
+        <task id="8" uid="1694ea06d7f2456ea7cdb318acd7035d" name="Elaboración del diagrama de clases" meeting="false" start="2026-05-06" duration="5" complete="100" expand="true"/>
+        <task id="10" uid="9eb5eceef6a94f60b3aee7d88caaf160" name="Elaboración del mapa de ofertas (v1)" meeting="false" start="2026-10-10" duration="3" complete="100" expand="true"/>
+        <task id="11" uid="52aaf1d697a4456aae8b4516d503ba5e" name="Elaboración y revisión del mapa de interacción (v1 y v2)" meeting="false" start="2026-10-06" duration="6" complete="100" expand="true"/>
+        <task id="12" uid="46f0b518c19341e787a065487e20cb18" name="Elaboración y revisión de bocetos y mockups en Figma" meeting="false" start="2026-10-13" duration="3" complete="100" expand="true"/>
+        <task id="13" uid="f9350dcf0e0b4308b8233ef571d43573" name="Elaboración y documentación del banco de pruebas" meeting="false" start="2026-11-05" duration="8" complete="100" expand="true"/>
+        <task id="14" uid="221db141616f442c80f13943eb98c43c" name="Planificación del lanzamiento del producto" meeting="false" start="2026-11-08" duration="3" complete="100" expand="true"/>
+        <task id="15" uid="16e598da0be447b8b0cdddb0d019be46" name="Planificación de los recursos humanos y networking" meeting="false" start="2026-11-10" duration="3" complete="100" expand="true"/>
+        <task id="16" uid="6e87a9cd586344879b7ffde055b88852" name="Desarrollo del sistema de registro e inicio de sesión" meeting="false" start="2026-11-15" duration="12" complete="100" expand="true"/>
+        <task id="17" uid="bcbe70157f154e8d99e1967e5caf6254" name="Desarrollo y pruebas de recuperación de contraseña" meeting="false" start="2026-11-15" duration="12" complete="100" expand="true"/>
+        <task id="18" uid="8964c49b385d42669d6b8dba8936295c" name="Creación y configuración de la base de datos de usuarios" meeting="false" start="2026-11-15" duration="12" complete="100" expand="true"/>
+        <task id="19" uid="57d4b58fad7249c7a356a6c09e8a195a" name="Pruebas de autenticación, sesiones y control de acceso" meeting="false" start="2026-11-26" duration="1" complete="100" expand="true"/>
+        <task id="9" uid="7f43c9f0f77e41fba62fdb841d2ca384" name="Elaboración del diagrama de componentes" meeting="false" start="2026-05-10" duration="1" complete="100" expand="true"/>
+    </tasks>
+    <resources>
+        <resource id="0" name="Jordi Caballol Canyelles" function="Default:0" contacts="" phone=""/>
+        <resource id="1" name="Maria Karolina Kokki" function="Default:0" contacts="" phone=""/>
+        <resource id="2" name="Samuel Cordero Martin" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="0" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="3" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="1" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="6" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="7" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="8" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="10" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="11" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="12" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="13" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="16" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="17" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="18" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="19" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="9" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="1" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="13" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="1" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
