@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --color-1: #F5F5F5;
+    --color-2: #02542C;
+    --color-3: #BA9427;
+    --color-4: #1E1E1E;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    color: #222;
+    background: var(--color-1);
+}
+
+.cabecera {
+    background: var(--color-2);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.cabecera a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1rem;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.contenido {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 400px;
+}
+
+.formulario label {
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.formulario button,
+.boton {
+    margin-top: 1rem;
+    padding: 0.7rem;
+    background: var(--color-2);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.mensaje-error {
+    background: #fdecea;
+    color: #b00020;
+    border: 1px solid #b00020;
+    padding: 0.7rem;
+    border-radius: 4px;
+}
+
+.lista-viviendas {
+    display: grid;
+    gap: 1rem;
+}
+
+.tarjeta-vivienda {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+.galeria-fotos img {
+    margin-right: 0.5rem;
+    border-radius: 4px;
+}
