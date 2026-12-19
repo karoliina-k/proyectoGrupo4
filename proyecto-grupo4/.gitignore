@@ -1,0 +1,3 @@
+/vendor/
+/imagenes/uploads/*
+!/imagenes/uploads/.htaccess

@@ -23,29 +23,55 @@ class Vivienda
 
     public static function listarDisponibles(array $filtros = []): array
     {
+        // Obtiene la conexión con la base de datos
         $db = Conexion::obtener();
 
+        // Establece la condición inicial: viviendas disponibles
         $condiciones = ['disponible = 1'];
-        $parametros  = [];
 
+        // Inicializa el array de parámetros de la consulta
+        $parametros = [];
+
+        // Añade el filtro por ciudad
         if (!empty($filtros['ciudad'])) {
             $condiciones[] = 'ciudad LIKE ?';
-            $parametros[]  = '%' . $filtros['ciudad'] . '%';
+            $parametros[] = '%' . $filtros['ciudad'] . '%';
         }
+
+        // Añade el filtro por tipo de alojamiento
         if (!empty($filtros['tipo'])) {
             $condiciones[] = 'tipo = ?';
-            $parametros[]  = $filtros['tipo'];
-        }
-        if (!empty($filtros['precio_max'])) {
-            $condiciones[] = 'precio_mes <= ?';
-            $parametros[]  = $filtros['precio_max'];
+            $parametros[] = $filtros['tipo'];
         }
 
-        $sql = 'SELECT * FROM viviendas WHERE ' . implode(' AND ', $condiciones)
+        // Añade el filtro por precio mínimo
+        if (isset($filtros['precio_min']) &&
+            $filtros['precio_min'] !== '') {
+
+            $condiciones[] = 'precio_mes >= ?';
+            $parametros[] = $filtros['precio_min'];
+        }
+
+        // Añade el filtro por precio máximo
+        if (isset($filtros['precio_max']) &&
+            $filtros['precio_max'] !== '') {
+
+            $condiciones[] = 'precio_mes <= ?';
+            $parametros[] = $filtros['precio_max'];
+        }
+
+        // Une las condiciones mediante el operador AND
+        $sql = 'SELECT * FROM viviendas WHERE '
+             . implode(' AND ', $condiciones)
              . ' ORDER BY fecha_publicacion DESC';
 
+        // Prepara la consulta SQL
         $stmt = $db->prepare($sql);
+
+        // Ejecuta la consulta con los parámetros correspondientes
         $stmt->execute($parametros);
+
+        // Devuelve todas las viviendas que cumplen las condiciones
         return $stmt->fetchAll();
     }
 

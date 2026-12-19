@@ -65,3 +65,15 @@ CREATE TABLE solicitudes (
         ON DELETE CASCADE,
     UNIQUE KEY uq_solicitud_unica (id_vivienda, id_inquilino)
 ) ENGINE=InnoDB;
+
+-- Tabla para la recuperación de contraseñas
+
+CREATE TABLE IF NOT EXISTS recuperacion_password (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    id_usuario INT UNSIGNED NOT NULL,
+    token_hash CHAR(64) NOT NULL UNIQUE,
+    fecha_expiracion DATETIME NOT NULL,
+
+    FOREIGN KEY (id_usuario) REFERENCES usuarios(id)
+        ON DELETE CASCADE
+) ENGINE=InnoDB;
